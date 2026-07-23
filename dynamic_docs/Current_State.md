@@ -1,5 +1,7 @@
 <!-- Purpose: A snapshot of where the project stands right now -- what works, what is in progress, what is broken. Rewritten by Claude each session. -->
 
-## Status: New Project
+## Status: In Progress
 
-<!-- Claude: On first Review, check code_base. If empty, this is a greenfield project -- update status to reflect that. If code_base contains files, this is an existing codebase onboarding -- summarise what is present and update status accordingly. Replace this note once the initial review is complete. -->
+code_base now contains one module: `happy_birthday.py`, exposing `print_happy_birthday(name: str) -> None`. Prints an original birthday greeting (not the copyrighted song lyrics). Runnable standalone, defaults to "friend". No external dependencies.
+
+Architecture_Design.md (project files + mirror) documents this module.
